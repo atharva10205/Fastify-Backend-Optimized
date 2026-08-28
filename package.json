@@ -1,0 +1,24 @@
+{
+  "name": "fastify-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:custom": "node customServer.js",
+    "start:raw": "node raw.js",
+    "start:fair": "node server_fair.js",
+    "compare": "node compare.js",
+    "compare:fair": "node compare_fair.js",
+    "dev": "node --watch server.js",
+    "loadtest": "node loadtest.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "fastify": "^5.12.0"
+  }
+}
